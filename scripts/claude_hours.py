@@ -7,7 +7,8 @@ twice. The gap between two events counts as play time when it is at most IDLE_MI
 a longer gap means you were away.
 
 Claude Code deletes old transcripts, so the minutes of each day are kept in a ledger
-(LEDGER) and a day's total never goes down.
+(LEDGER, committed with the card so a new machine starts from it) and a day's total never
+goes down, which also makes it safe to run on several machines.
 
 Usage: claude_hours.py [--push]
 """
@@ -25,7 +26,8 @@ PROJECTS = Path.home() / ".claude" / "projects"
 REPO = Path(__file__).resolve().parent.parent
 README = REPO / "README.md"
 CARD = REPO / "assets" / "claude-hours.svg"
-LEDGER = Path.home() / ".local" / "share" / "claude-hours" / "days.json"
+LEDGER = REPO / "data" / "claude-hours.json"
+OLD_LEDGER = Path.home() / ".local" / "share" / "claude-hours" / "days.json"  # before the ledger was committed
 START, END = "<!-- claude-hours:start -->", "<!-- claude-hours:end -->"
 TS = re.compile(rb'"timestamp":"(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d+)?Z)"')
 
@@ -58,6 +60,10 @@ def minutes_per_day(times):
 
 def merge_ledger(computed):
     ledger = json.loads(LEDGER.read_text()) if LEDGER.exists() else {}
+    if OLD_LEDGER.exists():
+        computed = defaultdict(float, computed)
+        for day, mins in json.loads(OLD_LEDGER.read_text()).items():
+            computed[day] = max(computed[day], mins)
     for day, mins in computed.items():
         ledger[day] = round(max(ledger.get(day, 0), mins), 1)
     LEDGER.parent.mkdir(parents=True, exist_ok=True)
@@ -115,6 +121,10 @@ def update_readme(total_h):
 
 
 def main():
+    push = "--push" in sys.argv
+    git = lambda *a: subprocess.run(["git", "-C", str(REPO), *a], check=True)
+    if push:  # take the other machines' days first
+        git("pull", "--rebase", "--autostash", "-q")
     ledger = merge_ledger(minutes_per_day(event_times()))
     if not ledger:
         sys.exit("no Claude Code activity found")
@@ -128,10 +138,8 @@ def main():
     update_readme(total_h)
     print(f"{fmt(total_h)} hrs on record, {fmt(recent_h)} hrs past 2 weeks")
 
-    if "--push" in sys.argv:
-        git = lambda *a: subprocess.run(["git", "-C", str(REPO), *a], check=True)
-        git("pull", "--rebase", "--autostash", "-q")
-        git("add", "README.md", str(CARD.relative_to(REPO)))
+    if push:
+        git("add", "README.md", str(CARD.relative_to(REPO)), str(LEDGER.relative_to(REPO)))
         if subprocess.run(["git", "-C", str(REPO), "diff", "--cached", "--quiet"]).returncode:
             git("commit", "-q", "-m", f"Claude Code: {fmt(total_h)} hrs on record")
         git("push", "-q")
