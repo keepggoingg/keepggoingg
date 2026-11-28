@@ -134,7 +134,7 @@ def main():
         git("add", "README.md", str(CARD.relative_to(REPO)))
         if subprocess.run(["git", "-C", str(REPO), "diff", "--cached", "--quiet"]).returncode:
             git("commit", "-q", "-m", f"Claude Code: {fmt(total_h)} hrs on record")
-            git("push", "-q")
+        git("push", "-q")
 
 
 if __name__ == "__main__":
