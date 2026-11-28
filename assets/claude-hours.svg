@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="110" viewBox="0 0 460 110">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2838"/><stop offset="1" stop-color="#2a475e"/>
+    </linearGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e08a6d"/><stop offset="1" stop-color="#b85a3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="110" rx="6" fill="url(#bg)"/>
+  <rect x="14" y="14" width="82" height="82" rx="4" fill="url(#art)"/>
+  <g transform="translate(55 55)" fill="#fff">
+    <rect x="-3" y="-26" width="6" height="52" rx="3"/>
+    <rect x="-3" y="-26" width="6" height="52" rx="3" transform="rotate(45)"/>
+    <rect x="-3" y="-26" width="6" height="52" rx="3" transform="rotate(90)"/>
+    <rect x="-3" y="-26" width="6" height="52" rx="3" transform="rotate(135)"/>
+  </g>
+  <g font-family="'Motiva Sans', Arial, Helvetica, sans-serif">
+    <text x="112" y="38" fill="#ffffff" font-size="20" font-weight="bold">Claude Code</text>
+    <text x="112" y="62" fill="#c6d4df" font-size="14">201.9 hrs on record</text>
+    <text x="112" y="82" fill="#8f98a0" font-size="12">70.8 hrs past 2 weeks · since Aug 2026</text>
+    <text x="446" y="98" fill="#66c0f4" font-size="10" text-anchor="end" letter-spacing="1">LAST PLAYED 28 NOV</text>
+  </g>
+</svg>

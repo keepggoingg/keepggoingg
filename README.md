@@ -40,6 +40,12 @@
   <img src="https://img.shields.io/badge/LLM_pipelines-203a43?style=for-the-badge&logo=python&logoColor=white" alt="LLM pipelines" />
 </p>
 
+<!-- claude-hours:start -->
+<p align="center">
+  <img src="assets/claude-hours.svg" alt="Claude Code: 201.9 hrs on record" />
+</p>
+<!-- claude-hours:end -->
+
 ## 🌍 Open source
 
 **[eEarly](https://github.com/e-early)**: open-source backend modules I work on as a full stack developer.
