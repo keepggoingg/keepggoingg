@@ -42,7 +42,7 @@
 
 <!-- claude-hours:start -->
 <p align="center">
-  <img src="assets/claude-hours.svg" alt="Claude Code: 211.8 hrs on record" />
+  <img src="assets/claude-hours.svg" alt="Claude Code: 219.3 hrs on record" />
 </p>
 <!-- claude-hours:end -->
 
