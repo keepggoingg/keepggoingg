@@ -40,17 +40,6 @@ Full stack developer at **[Result](https://www.result.si)** in Ljubljana since 2
 <a href="https://github.com/keepggoingg/music_import_export"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/os5-dark.png"><img src="assets/glass/os5-light.png" alt="music_import_export" width="49%" /></picture></a><a href="https://github.com/e-early"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/os-eearly-dark.png"><img src="assets/glass/os-eearly-light.png" alt="e-early: open-source health platform modules I work on at Result" width="49%" /></picture></a>
 </div>
 
-## Portfolio
-
-<div>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-01_ai_document_extraction-dark.png"><img src="assets/glass/pf-01_ai_document_extraction-light.png" alt="AI Document Data Extraction" width="100%" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-02_document_labeling_app-dark.png"><img src="assets/glass/pf-02_document_labeling_app-light.png" alt="Document Labeling & Review App" width="100%" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-03_biometric_sensor_app-dark.png"><img src="assets/glass/pf-03_biometric_sensor_app-light.png" alt="Biometric Sensor Mobile App" width="100%" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-04_vehicle_handover_platform-dark.png"><img src="assets/glass/pf-04_vehicle_handover_platform-light.png" alt="Vehicle Handover Platform" width="100%" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-05_car_leasing_platform-dark.png"><img src="assets/glass/pf-05_car_leasing_platform-light.png" alt="Car Leasing Platform" width="100%" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-06_hr_recruiting_platform-dark.png"><img src="assets/glass/pf-06_hr_recruiting_platform-light.png" alt="HR Recruiting Platform" width="100%" /></picture>
-</div>
-
 ## What I've worked on
 
 <div>
@@ -91,4 +80,15 @@ Full stack developer at **[Result](https://www.result.si)** in Ljubljana since 2
   <source media="(prefers-color-scheme: dark)" srcset="assets/glass/cf2-dark.png">
   <img src="assets/glass/cf2-light.png" alt="DSI 2024, Portorož: Slovenian Informatics Days" width="100%">
 </picture>
+</div>
+
+## Portfolio
+
+<div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-01_ai_document_extraction-dark.png"><img src="assets/glass/pf-01_ai_document_extraction-light.png" alt="AI Document Data Extraction" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-02_document_labeling_app-dark.png"><img src="assets/glass/pf-02_document_labeling_app-light.png" alt="Document Labeling & Review App" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-03_biometric_sensor_app-dark.png"><img src="assets/glass/pf-03_biometric_sensor_app-light.png" alt="Biometric Sensor Mobile App" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-04_vehicle_handover_platform-dark.png"><img src="assets/glass/pf-04_vehicle_handover_platform-light.png" alt="Vehicle Handover Platform" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-05_car_leasing_platform-dark.png"><img src="assets/glass/pf-05_car_leasing_platform-light.png" alt="Car Leasing Platform" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-06_hr_recruiting_platform-dark.png"><img src="assets/glass/pf-06_hr_recruiting_platform-light.png" alt="HR Recruiting Platform" width="100%" /></picture>
 </div>
