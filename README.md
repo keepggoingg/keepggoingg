@@ -34,14 +34,12 @@ Full stack developer at **[Result](https://www.result.si)** in Ljubljana since 2
 
 ## Open source
 
-**[eEarly](https://github.com/e-early)**: open-source backend modules I work on as a full stack developer.
-
-| Repository | What it is | Stack |
-|---|---|---|
-| [eearly-mobile-module-service](https://github.com/e-early/eearly-mobile-module-service) | API service behind the mobile app | Java, Spring Boot, gRPC, PostgreSQL |
-| [eearly-admin-module-service](https://github.com/e-early/eearly-admin-module-service) | Back-office / admin service | Java, Spring Boot, PostgreSQL |
-| [eearly-mobile-module-keycloak](https://github.com/e-early/eearly-mobile-module-keycloak) · [eearly-admin-module-keycloak](https://github.com/e-early/eearly-admin-module-keycloak) | Keycloak setup for auth | Keycloak, Docker |
-| [eearly-ehr-module-service](https://github.com/e-early/eearly-ehr-module-service) | EHR integration module | Docker, Shell |
+<div>
+<a href="https://github.com/keepggoingg/homelab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/os0-dark.png"><img src="assets/glass/os0-light.png" alt="homelab" width="49%" /></picture></a><a href="https://github.com/keepggoingg/claude-inline-images"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/os1-dark.png"><img src="assets/glass/os1-light.png" alt="claude-inline-images" width="49%" /></picture></a>
+<a href="https://github.com/keepggoingg/dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/os2-dark.png"><img src="assets/glass/os2-light.png" alt="dotfiles" width="49%" /></picture></a><a href="https://github.com/keepggoingg/hololens_anatomy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/os3-dark.png"><img src="assets/glass/os3-light.png" alt="hololens_anatomy" width="49%" /></picture></a>
+<a href="https://github.com/keepggoingg/eldenring_dualsense_support"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/os4-dark.png"><img src="assets/glass/os4-light.png" alt="eldenring_dualsense_support" width="49%" /></picture></a><a href="https://github.com/keepggoingg/music_import_export"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/os5-dark.png"><img src="assets/glass/os5-light.png" alt="music_import_export" width="49%" /></picture></a>
+<a href="https://github.com/e-early"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/os-eearly-dark.png"><img src="assets/glass/os-eearly-light.png" alt="e-early: open-source health platform modules I work on at Result" width="100%" /></picture></a>
+</div>
 
 ## Portfolio
 
