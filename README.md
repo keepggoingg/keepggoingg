@@ -1,13 +1,15 @@
 <!-- Header -->
+<div>
 <a href="https://www.linkedin.com/in/aleksandr-shishkov/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/glass/header-dark.png">
   <img src="assets/glass/header-light.png" alt="Aleksandr Shishkov, full stack developer in Ljubljana: Flutter, Go, Java, Python, Kubernetes" width="100%">
 </picture></a>
+</div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aleksandr-shishkov/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pill-linkedin-dark.png"><img src="assets/glass/pill-linkedin-light.png" alt="LinkedIn" height="26" /></picture></a>
-  <a href="https://www.result.si"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pill-result-dark.png"><img src="assets/glass/pill-result-light.png" alt="Result d.o.o." height="26" /></picture></a>
-  <img src="https://komarev.com/ghpvc/?username=keepggoingg&style=flat-square&color=d63d17&label=profile+views" alt="Profile views" height="26" />
+  <a href="https://www.linkedin.com/in/aleksandr-shishkov/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pill-linkedin-dark.png"><img src="assets/glass/pill-linkedin-light.png" alt="LinkedIn" height="34" /></picture></a>
+  <a href="https://www.result.si"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pill-result-dark.png"><img src="assets/glass/pill-result-light.png" alt="Result d.o.o." height="34" /></picture></a>
+  <img src="https://komarev.com/ghpvc/?username=keepggoingg&style=flat-square&color=d63d17&label=profile+views" alt="Profile views" height="34" />
 </p>
 
 ## About me
@@ -43,47 +45,18 @@ Full stack developer at **[Result](https://www.result.si)** in Ljubljana since 2
 
 ## Portfolio
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-01_ai_document_extraction-dark.png"><img src="assets/glass/pf-01_ai_document_extraction-light.png" alt="AI Document Data Extraction" /></picture><br/>
-      <b>AI Document Data Extraction</b><br/>
-      <sub>OCR + ML + LLM pipeline → structured data</sub>
-    </td>
-    <td width="50%" align="center">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-02_document_labeling_app-dark.png"><img src="assets/glass/pf-02_document_labeling_app-light.png" alt="Document Labeling & Review App" /></picture><br/>
-      <b>Document Labeling & Review App</b><br/>
-      <sub>React + Python app for verifying AI output</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-03_biometric_sensor_app-dark.png"><img src="assets/glass/pf-03_biometric_sensor_app-light.png" alt="Biometric Sensor Mobile App" /></picture><br/>
-      <b>Biometric Sensor Mobile App</b><br/>
-      <sub>Flutter + Java/gRPC healthcare app (eEarly)</sub>
-    </td>
-    <td width="50%" align="center">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-04_vehicle_handover_platform-dark.png"><img src="assets/glass/pf-04_vehicle_handover_platform-light.png" alt="Vehicle Handover Platform" /></picture><br/>
-      <b>Vehicle Handover Platform</b><br/>
-      <sub>Flutter + Go, gRPC, MinIO, Prometheus</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-05_car_leasing_platform-dark.png"><img src="assets/glass/pf-05_car_leasing_platform-light.png" alt="Car Leasing Platform" /></picture><br/>
-      <b>Car Leasing Platform</b><br/>
-      <sub>React + Flutter + Spring Boot</sub>
-    </td>
-    <td width="50%" align="center">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-06_hr_recruiting_platform-dark.png"><img src="assets/glass/pf-06_hr_recruiting_platform-light.png" alt="HR Recruiting Platform" /></picture><br/>
-      <b>HR Recruiting Platform</b><br/>
-      <sub>JavaScript + Java, Docker, Jenkins</sub>
-    </td>
-  </tr>
-</table>
+<div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-01_ai_document_extraction-dark.png"><img src="assets/glass/pf-01_ai_document_extraction-light.png" alt="AI Document Data Extraction" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-02_document_labeling_app-dark.png"><img src="assets/glass/pf-02_document_labeling_app-light.png" alt="Document Labeling & Review App" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-03_biometric_sensor_app-dark.png"><img src="assets/glass/pf-03_biometric_sensor_app-light.png" alt="Biometric Sensor Mobile App" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-04_vehicle_handover_platform-dark.png"><img src="assets/glass/pf-04_vehicle_handover_platform-light.png" alt="Vehicle Handover Platform" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-05_car_leasing_platform-dark.png"><img src="assets/glass/pf-05_car_leasing_platform-light.png" alt="Car Leasing Platform" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass/pf-06_hr_recruiting_platform-dark.png"><img src="assets/glass/pf-06_hr_recruiting_platform-light.png" alt="HR Recruiting Platform" width="100%" /></picture>
+</div>
 
 ## What I've worked on
 
+<div>
 <a href="https://github.com/e-early"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/glass/tl0-dark.png">
   <img src="assets/glass/tl0-light.png" alt="eEarly, 2024 to now: biometric sensor app and back office. Flutter, Java, Spring Boot, Kubernetes" width="100%">
@@ -104,9 +77,11 @@ Full stack developer at **[Result](https://www.result.si)** in Ljubljana since 2
   <source media="(prefers-color-scheme: dark)" srcset="assets/glass/tl4-dark.png">
   <img src="assets/glass/tl4-light.png" alt="Vehicle handover app, 2021 to 2024. Flutter, Go, gRPC, MinIO, Prometheus" width="100%">
 </picture></a>
+</div>
 
 ## Conferences and papers
 
+<div>
 <a href="https://ceur-ws.org/Vol-3657/paper2.pdf"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/glass/cf0-dark.png">
   <img src="assets/glass/cf0-light.png" alt="HCI SI 2023, Maribor: Progressive education, augmented reality visualization of human anatomy on HoloLens 2. CEUR Workshop Proceedings, Vol. 3657" width="100%">
@@ -119,3 +94,4 @@ Full stack developer at **[Result](https://www.result.si)** in Ljubljana since 2
   <source media="(prefers-color-scheme: dark)" srcset="assets/glass/cf2-dark.png">
   <img src="assets/glass/cf2-light.png" alt="DSI 2024, Portorož: Slovenian Informatics Days" width="100%">
 </picture>
+</div>
