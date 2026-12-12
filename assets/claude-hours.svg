@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="110" viewBox="0 0 460 110">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1b2838"/><stop offset="1" stop-color="#2a475e"/>
-    </linearGradient>
-    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#e08a6d"/><stop offset="1" stop-color="#b85a3d"/>
-    </linearGradient>
+    <clipPath id="c"><rect width="880" height="200" rx="28"/></clipPath>
+    <filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="46"/></filter>
   </defs>
-  <rect width="460" height="110" rx="6" fill="url(#bg)"/>
-  <rect x="14" y="14" width="82" height="82" rx="4" fill="url(#art)"/>
-  <g transform="translate(55 55)" fill="#fff">
-    <rect x="-3" y="-26" width="6" height="52" rx="3"/>
-    <rect x="-3" y="-26" width="6" height="52" rx="3" transform="rotate(45)"/>
-    <rect x="-3" y="-26" width="6" height="52" rx="3" transform="rotate(90)"/>
-    <rect x="-3" y="-26" width="6" height="52" rx="3" transform="rotate(135)"/>
-  </g>
-  <g font-family="'Motiva Sans', Arial, Helvetica, sans-serif">
-    <text x="112" y="38" fill="#ffffff" font-size="20" font-weight="bold">Claude Code</text>
-    <text x="112" y="62" fill="#c6d4df" font-size="14">262.3 hrs on record</text>
-    <text x="112" y="82" fill="#8f98a0" font-size="12">65.1 hrs past 2 weeks · since Aug 2026</text>
-    <text x="446" y="98" fill="#66c0f4" font-size="10" text-anchor="end" letter-spacing="1">LAST PLAYED 11 DEC</text>
+  <g clip-path="url(#c)">
+    <rect width="880" height="200" fill="#f2f0ec"/>
+    <g filter="url(#b)"><circle cx="40" cy="10" r="120" fill="#ffb48c"/><circle cx="860" cy="20" r="110" fill="#aacdfa"/><circle cx="520" cy="230" r="110" fill="#a8d8c4"/></g>
+    <rect x="16" y="16" width="848" height="168" rx="22" fill="#ffffff" fill-opacity=".6" stroke="#ffffff" stroke-opacity=".9"/>
+    <rect x="40" y="40" width="120" height="120" rx="22" fill="#d63d17"/>
+    <g transform="translate(100 100)" fill="#ffffff">
+      <rect x="-4" y="-34" width="8" height="68" rx="4"/><rect x="-4" y="-34" width="8" height="68" rx="4" transform="rotate(45)"/>
+      <rect x="-4" y="-34" width="8" height="68" rx="4" transform="rotate(90)"/><rect x="-4" y="-34" width="8" height="68" rx="4" transform="rotate(135)"/>
+    </g>
+    <g font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#101216">
+      <text x="186" y="68" font-size="22" font-weight="600" letter-spacing="-.3">Claude Code</text>
+      <text x="186" y="118" font-family="'Geist Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="40" font-weight="500" letter-spacing="-1.5">262.3<tspan font-family="Geist, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#585c65" letter-spacing="0"> hrs on record</tspan></text>
+      <text x="186" y="150" font-size="14" fill="#585c65">59.7 hrs past 2 weeks · since Aug 2026 · last played 11 Dec</text>
+      <text x="620" y="62" font-size="12" fill="#585c65">Past 2 weeks</text>
+    </g>
+    <line x1="620" x2="840" y1="150.5" y2="150.5" stroke="#101218" stroke-opacity=".1"/>
+    <rect x="620" y="142.0" width="10" height="8.0" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="636" y="146.4" width="10" height="3.6" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="652" y="80.0" width="10" height="70.0" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="668" y="82.8" width="10" height="67.2" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="684" y="90.7" width="10" height="59.3" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="700" y="108.3" width="10" height="41.7" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="716" y="142.3" width="10" height="7.7" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="732" y="123.1" width="10" height="26.9" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="748" y="93.5" width="10" height="56.5" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="764" y="89.6" width="10" height="60.4" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="780" y="94.8" width="10" height="55.2" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="796" y="102.6" width="10" height="47.4" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="812" y="126.2" width="10" height="23.8" rx="3" fill="#101216" fill-opacity="0.78"/><rect x="828" y="147.0" width="10" height="3.0" rx="3" fill="#d63d17" fill-opacity="1"/>
   </g>
 </svg>
