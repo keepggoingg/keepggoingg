@@ -28,7 +28,7 @@ Full stack developer at **[Result](https://www.result.si)** in Ljubljana since 2
 
 <!-- claude-hours:start -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/claude-hours-dark.svg"><img src="assets/claude-hours.svg" alt="Claude Code: 266.4 hrs on record" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/claude-hours-dark.svg"><img src="assets/claude-hours.svg" alt="Claude Code: 269.5 hrs on record" width="100%" /></picture>
 </p>
 <!-- claude-hours:end -->
 
